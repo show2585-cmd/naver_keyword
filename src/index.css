@@ -1,0 +1,129 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+    --font-sans: 'Helvetica Neue', Helvetica, Arial, 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Malgun Gothic', sans-serif;
+    --color-sidebar-ring: var(--sidebar-ring);
+    --color-sidebar-border: var(--sidebar-border);
+    --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+    --color-sidebar-accent: var(--sidebar-accent);
+    --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+    --color-sidebar-primary: var(--sidebar-primary);
+    --color-sidebar-foreground: var(--sidebar-foreground);
+    --color-sidebar: var(--sidebar);
+    --color-ring: var(--ring);
+    --color-input: var(--input);
+    --color-border: var(--border);
+    --color-destructive: var(--destructive);
+    --color-accent-foreground: var(--accent-foreground);
+    --color-accent: var(--accent);
+    --color-muted-foreground: var(--muted-foreground);
+    --color-muted: var(--muted);
+    --color-secondary-foreground: var(--secondary-foreground);
+    --color-secondary: var(--secondary);
+    --color-primary-foreground: var(--primary-foreground);
+    --color-primary: var(--primary);
+    --color-popover-foreground: var(--popover-foreground);
+    --color-popover: var(--popover);
+    --color-card-foreground: var(--card-foreground);
+    --color-card: var(--card);
+    --color-foreground: var(--foreground);
+    --color-background: var(--background);
+    --color-warning: var(--warning);
+    --color-announcement: var(--announcement);
+    --radius-sm: 4px;
+    --radius-md: 6px;
+    --radius-lg: 8px;
+    --radius-xl: 12px;
+    --radius-2xl: 20px;
+    --radius-pill: 500px;
+    --radius-full: 9999px;
+}
+
+/* 라이트 모드: Spotify 팔레트를 밝은 배경에 맞게 조정 (그린 액센트는 유지) */
+:root {
+    --background: #ffffff;
+    --foreground: #121212;
+    --card: #f7f7f7;
+    --card-foreground: #121212;
+    --popover: #ffffff;
+    --popover-foreground: #121212;
+    --primary: #1db954;
+    --primary-foreground: #000000;
+    --secondary: #f0f0f0;
+    --secondary-foreground: #121212;
+    --muted: #f0f0f0;
+    --muted-foreground: #5c5c5c;
+    --accent: #ececec;
+    --accent-foreground: #121212;
+    --destructive: #e0364a;
+    --warning: #b5690a;
+    --announcement: #1a6fd4;
+    --border: rgb(0 0 0 / 10%);
+    --input: #f0f0f0;
+    --ring: #1db954;
+    --sidebar: #ffffff;
+    --sidebar-foreground: #121212;
+    --sidebar-primary: #1db954;
+    --sidebar-primary-foreground: #000000;
+    --sidebar-accent: #f0f0f0;
+    --sidebar-accent-foreground: #121212;
+    --sidebar-border: rgb(0 0 0 / 10%);
+    --sidebar-ring: #1db954;
+}
+
+/* 다크 모드(기본값): Spotify 근흑 팔레트 */
+.dark {
+    --background: #121212;
+    --foreground: #ffffff;
+    --card: #181818;
+    --card-foreground: #ffffff;
+    --popover: #1f1f1f;
+    --popover-foreground: #ffffff;
+    --primary: #1ed760;
+    --primary-foreground: #000000;
+    --secondary: #1f1f1f;
+    --secondary-foreground: #ffffff;
+    --muted: #1f1f1f;
+    --muted-foreground: #b3b3b3;
+    --accent: #272727;
+    --accent-foreground: #ffffff;
+    --destructive: #f3727f;
+    --warning: #ffa42b;
+    --announcement: #539df5;
+    --border: rgb(255 255 255 / 10%);
+    --input: #1f1f1f;
+    --ring: #1ed760;
+    --sidebar: #121212;
+    --sidebar-foreground: #ffffff;
+    --sidebar-primary: #1ed760;
+    --sidebar-primary-foreground: #000000;
+    --sidebar-accent: #1f1f1f;
+    --sidebar-accent-foreground: #ffffff;
+    --sidebar-border: rgb(255 255 255 / 10%);
+    --sidebar-ring: #1ed760;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    @apply font-sans;
+  }
+  body {
+    @apply bg-background text-foreground;
+    letter-spacing: 0.14px;
+  }
+}
+
+@layer utilities {
+  .shadow-elevated {
+    box-shadow: rgba(0, 0, 0, 0.3) 0px 8px 8px;
+  }
+  .shadow-dialog {
+    box-shadow: rgba(0, 0, 0, 0.5) 0px 8px 24px;
+  }
+}

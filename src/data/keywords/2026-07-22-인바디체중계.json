@@ -1,0 +1,36 @@
+{
+  "slug": "2026-07-22-인바디체중계",
+  "keyword": "인바디체중계",
+  "category": "생활용품",
+  "date": "2026-07-22",
+  "title": "인바디체중계 키워드, 월 2.6만 검색인데 상위 10개 중 7개가 한 브랜드",
+  "body": "이번 주 키워드는 인바디체중계입니다. 생활용품 카테고리에서 체성분·체중 측정기를 판매하거나 취급하는 셀러라면 눈여겨볼 만한 키워드인데요, 실제 검색 데이터와 상위노출 상품을 살펴보며 어떻게 활용하면 좋을지 정리해봤습니다.\n\n검색량부터 보면 PC 4,470회, 모바일 21,800회로 합산 26,270회가 나옵니다. 모바일 비중이 압도적으로 높아 실제 구매 결정도 모바일에서 이뤄질 가능성이 큽니다. 경쟁정도는 중간으로 완전한 레드오션은 아니지만, 이미 자리를 잡은 브랜드가 뚜렷한 편입니다. 다만 평균 클릭률은 PC 0.46%, 모바일 1.91%로 그리 높지 않은데, 이는 검색 결과 안에 특정 브랜드가 워낙 강하게 자리 잡고 있어 다른 상품이 클릭을 가져가기 쉽지 않다는 신호로 읽을 수 있습니다.\n\n실제로 네이버쇼핑 상위노출 상품 10개 중 7개가 인바디 브랜드입니다. 이 키워드는 사실상 특정 브랜드명이 일반명사처럼 굳어진 케이스로, 소비자들이 가정용 체중계 전반을 인바디로 인식하고 검색한다고 봐야 합니다. 가격대는 1만원대 저가형부터 40만원대 프리미엄 다이얼 모델까지 폭넓게 형성돼 있고, 그 사이를 CAS·아이리버·셰퍼 같은 상대적으로 저렴한 브랜드가 채우고 있습니다. 카테고리 자체는 생활/건강으로 명확해서 엉뚱한 상품이 섞여 노출되는 문제는 없습니다.\n\n이 구도에서 판매자가 취할 전략은 비교적 명확합니다. 첫째, 정품 인바디 제품을 취급한다면 상품명 앞부분에 인바디체중계를 그대로 노출하되 모델명(다이얼, 스마트 등)을 함께 써서 검색 의도를 세분화하는 것이 좋습니다. 반대로 인바디가 아닌 자체 브랜드 제품이라면 이 키워드 하나로 정면 승부하기보다, 연관키워드 중 체중계추천처럼 비교·탐색 의도가 담긴 키워드를 상세페이지 초반에 배치해 인바디 대비 가격 메리트를 강조하는 편이 유리합니다.\n\n둘째, 키워드광고에서는 인바디체중계를 입찰하되 클릭률이 낮다는 점을 감안해 광고 문구에 가격, 정품 인증, 무료배송 같은 차별점을 명시해 클릭을 유도해야 합니다. 셋째, 나머지 연관키워드인 빨대, 수납함, 차량용품, 사무용품, 이쑤시개, 청소용품 등은 체중계와 직접 관련 없는 생활용품 카테고리 일반 검색어이므로 억지로 상품명에 엮기보다는 무시하고, 실질적으로 관련 있는 체중계추천 정도만 상세페이지 하단 태그나 연관 검색어 영역에 추가하는 것이 현실적인 활용법입니다.",
+  "stats": {
+    "monthlyPcQcCnt": 4470,
+    "monthlyMobileQcCnt": 21800,
+    "compIdx": "중간",
+    "plAvgDepth": 8,
+    "monthlyAvePcClkCnt": 19.3,
+    "monthlyAveMobileClkCnt": 389.1,
+    "monthlyAvePcCtr": 0.46,
+    "monthlyAveMobileCtr": 1.91
+  },
+  "relatedKeywords": [
+    { "keyword": "빨대", "monthlyPcQcCnt": 2010, "monthlyMobileQcCnt": 6590, "compIdx": "중간" },
+    { "keyword": "수납함", "monthlyPcQcCnt": 2200, "monthlyMobileQcCnt": 6260, "compIdx": "중간" },
+    { "keyword": "체중계추천", "monthlyPcQcCnt": 4180, "monthlyMobileQcCnt": 3320, "compIdx": "중간" },
+    { "keyword": "차량용품", "monthlyPcQcCnt": 2060, "monthlyMobileQcCnt": 5430, "compIdx": "중간" },
+    { "keyword": "사무용품", "monthlyPcQcCnt": 4190, "monthlyMobileQcCnt": 3160, "compIdx": "중간" },
+    { "keyword": "이쑤시개", "monthlyPcQcCnt": 970, "monthlyMobileQcCnt": 4030, "compIdx": "중간" },
+    { "keyword": "칠순축하문구", "monthlyPcQcCnt": 450, "monthlyMobileQcCnt": 4020, "compIdx": "중간" },
+    { "keyword": "청소용품", "monthlyPcQcCnt": 1420, "monthlyMobileQcCnt": 3030, "compIdx": "중간" }
+  ],
+  "topProducts": [
+    { "title": "HSH 스마트인 바디 체중계", "lprice": 16900, "mallName": "네이버", "brand": null, "category": "생활/건강" },
+    { "title": "인바디 체중계 iriver 정확한 스마트 체지방", "lprice": 39800, "mallName": "지트피아", "brand": "아이리버", "category": "생활/건강" },
+    { "title": "인바디 체중계 스마트 측정 체지방계 체성분 H20N", "lprice": 209000, "mallName": "네이버", "brand": "인바디", "category": "생활/건강" },
+    { "title": "인바디 다이얼 체중계 H40NWi", "lprice": 409000, "mallName": "네이버", "brand": "인바디", "category": "생활/건강" },
+    { "title": "하이젠테크 스마트 체중계 디지털 인바디", "lprice": 16350, "mallName": "네이버", "brand": null, "category": "생활/건강" },
+    { "title": "인바디 스마트 체중계 다이얼 H30NWi", "lprice": 331000, "mallName": "네이버", "brand": "인바디", "category": "생활/건강" }
+  ]
+}

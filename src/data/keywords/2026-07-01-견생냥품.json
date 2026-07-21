@@ -1,0 +1,32 @@
+{
+  "slug": "2026-07-01-견생냥품",
+  "keyword": "견생냥품",
+  "category": "반려동물용품",
+  "date": "2026-07-01",
+  "title": "견생냥품 키워드로 알아보는, 특정 셀러명이 검색어가 되는 순간",
+  "body": "이번 주 키워드는 견생냥품입니다. 반려동물용품 카테고리를 훑다가 눈에 띈 키워드인데, 살펴보니 특정 판매처의 상호명이 하나의 검색 키워드로 굳어진 사례였습니다.\n\n월간 검색수는 PC 380회, 모바일 2,120회로 합산 2,500회이고, 경쟁정도는 낮음입니다. 클릭률은 PC 9.91%, 모바일 7.96%로 다른 키워드들에 비해 상당히 높은 편인데, 이는 이미 이 이름을 알고 찾아오는 재구매·지명 검색 비중이 크다는 뜻입니다.\n\n실제로 네이버쇼핑 검색 결과 대부분이 견생냥품이라는 이름을 상품명에 그대로 넣은 케이지, 캣타워, 하네스류였습니다. 즉 이 키워드는 불특정 다수를 끌어오는 대표 키워드가 아니라, 이미 브랜드를 인지한 고객이 재방문하거나 다른 판매처가 같은 상품을 팔며 상호를 태그처럼 따라 붙인 경우입니다. 신규 판매자가 이 키워드 자체를 메인으로 노려 유입을 늘리기는 어렵습니다.\n\n이럴 때 판매자가 얻어야 할 인사이트는 키워드 자체가 아니라, 같이 노출되는 진짜 카테고리 키워드입니다. 이번 조회에서 함께 뜬 고양이화장실(월 17,580), 강아지샴푸(월 13,550), 강아지유산균(월 13,950) 같은 키워드들이 훨씬 실질적인 유입 통로입니다.\n\n실전 팁은 이렇습니다. 첫째, 특정 상호나 브랜드명이 검색량 상위에 잡히더라도 신규 셀러는 그대로 따라 쓰기보다 같은 카테고리의 일반 명사형 키워드(강아지샴푸, 고양이화장실 등)를 메인으로 잡아야 합니다. 둘째, 상호형 키워드는 오히려 내 브랜드가 자리 잡은 뒤 자사 브랜드 검색 방어용으로 활용하는 것이 맞는 전략입니다. 셋째, 반려동물 카테고리는 유산균·샴푸처럼 소모품성 키워드의 경쟁도가 중간 수준으로 안정적이니, 재구매 주기를 노린 정기구독형 상세페이지 문구를 함께 준비하면 좋습니다.",
+  "stats": {
+    "monthlyPcQcCnt": 380,
+    "monthlyMobileQcCnt": 2120,
+    "compIdx": "낮음",
+    "plAvgDepth": 1,
+    "monthlyAvePcClkCnt": 17.5,
+    "monthlyAveMobileClkCnt": 64.8,
+    "monthlyAvePcCtr": 9.91,
+    "monthlyAveMobileCtr": 7.96
+  },
+  "relatedKeywords": [
+    { "keyword": "고양이화장실", "monthlyPcQcCnt": 2880, "monthlyMobileQcCnt": 14700, "compIdx": "중간" },
+    { "keyword": "강아지유산균", "monthlyPcQcCnt": 2250, "monthlyMobileQcCnt": 11700, "compIdx": "중간" },
+    { "keyword": "강아지샴푸", "monthlyPcQcCnt": 2550, "monthlyMobileQcCnt": 11000, "compIdx": "중간" },
+    { "keyword": "강아지영양제", "monthlyPcQcCnt": 1790, "monthlyMobileQcCnt": 6200, "compIdx": "중간" },
+    { "keyword": "펫드라이룸", "monthlyPcQcCnt": 1040, "monthlyMobileQcCnt": 6560, "compIdx": "중간" },
+    { "keyword": "고양이용품", "monthlyPcQcCnt": 760, "monthlyMobileQcCnt": 3550, "compIdx": "중간" }
+  ],
+  "topProducts": [
+    { "title": "T자 캣터널 애견용품 견생냥품", "lprice": 9770, "mallName": "롯데ON", "brand": null, "category": "생활/건강" },
+    { "title": "알샵 반려견 물놀이 튜브 애견용품샵 반려동물용품점 견생냥품", "lprice": 15950, "mallName": "살림알리샵", "brand": null, "category": "생활/건강" },
+    { "title": "견생냥품 고양이 호텔 캣 강아지 아파트 놀이터 대형 원목 케이지 고급 빌라 가구 호텔장 중형 화이트", "lprice": 4700, "mallName": "쿠팡", "brand": null, "category": "생활/건강" },
+    { "title": "견생냥품 강아지 하네스 가슴줄 리드줄 세트", "lprice": 5550, "mallName": "이음이음상점", "brand": null, "category": "생활/건강" }
+  ]
+}

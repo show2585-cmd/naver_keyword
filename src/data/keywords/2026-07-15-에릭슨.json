@@ -1,0 +1,34 @@
+{
+  "slug": "2026-07-15-에릭슨",
+  "keyword": "에릭슨",
+  "category": "화장품",
+  "date": "2026-07-15",
+  "title": "에릭슨 키워드, 검색량은 적어도 경쟁 낮은 니치 브랜드 키워드를 노려야 하는 이유",
+  "body": "이번 주 키워드는 에릭슨입니다. 스위스 프리미엄 스킨케어 브랜드명인데, 화장품 카테고리 전체를 훑다가 검색량 대비 경쟁도가 눈에 띄게 낮아 골라봤습니다.\n\n월간 검색수는 PC 430회, 모바일 1,230회로 합산 1,660회입니다. 앞서 살펴본 대형 키워드들에 비하면 확실히 작은 규모입니다. 하지만 경쟁정도(compIdx)는 낮음으로, 이 키워드에 광고를 태우거나 콘텐츠를 만드는 판매자가 아직 많지 않다는 뜻입니다.\n\n실제로 네이버쇼핑에서 에릭슨을 검색하면 노출되는 상품 대부분이 13만원대부터 50만원대까지 고가 크림·세럼류이고, 대부분 브랜드 정품관이나 소수 전문 편집숍이 자리를 차지하고 있습니다. 즉 이 키워드는 저가 경쟁이 아니라 신뢰도와 정품 인증이 관건인 시장이라는 신호입니다.\n\n이런 니치 브랜드 키워드는 검색량 자체보다 전환율을 보고 접근해야 합니다. 검색하는 사람이 이미 브랜드를 알고 찾아오는 경우가 많아, 상세페이지에서 정품 인증·성분·사용법을 꼼꼼히 보여주면 상대적으로 적은 트래픽으로도 높은 전환을 기대할 수 있습니다.\n\n실전 팁을 드리면, 첫째 상품명에는 에릭슨 단독보다 에릭슨 크림, 에릭슨 세럼처럼 제품 라인을 붙여 검색 의도를 좁히는 것이 좋습니다. 둘째, 경쟁이 낮은 지금이 오히려 상위노출을 선점할 기회이니 상세페이지 SEO(제목, 대표이미지 alt, 태그)에 신경 쓸 가치가 있습니다. 셋째, 고가 상품인 만큼 리뷰와 정품 인증 배지를 상단에 배치해 신뢰를 먼저 확보하는 편이 전환에 유리합니다.",
+  "stats": {
+    "monthlyPcQcCnt": 430,
+    "monthlyMobileQcCnt": 1230,
+    "compIdx": "낮음",
+    "plAvgDepth": 0,
+    "monthlyAvePcClkCnt": 0,
+    "monthlyAveMobileClkCnt": 0,
+    "monthlyAvePcCtr": 0,
+    "monthlyAveMobileCtr": 0
+  },
+  "relatedKeywords": [
+    { "keyword": "화장품", "monthlyPcQcCnt": 5380, "monthlyMobileQcCnt": 17400, "compIdx": "중간" },
+    { "keyword": "아이오페레티놀", "monthlyPcQcCnt": 2060, "monthlyMobileQcCnt": 18100, "compIdx": "중간" },
+    { "keyword": "레티놀크림", "monthlyPcQcCnt": 1370, "monthlyMobileQcCnt": 9950, "compIdx": "중간" },
+    { "keyword": "로션", "monthlyPcQcCnt": 1510, "monthlyMobileQcCnt": 6880, "compIdx": "중간" },
+    { "keyword": "레티날", "monthlyPcQcCnt": 1150, "monthlyMobileQcCnt": 5850, "compIdx": "중간" },
+    { "keyword": "메리쏘드", "monthlyPcQcCnt": 670, "monthlyMobileQcCnt": 4560, "compIdx": "중간" }
+  ],
+  "topProducts": [
+    { "title": "에릭슨 슈프림 엑스트라 뉴트리션 리치 크림 200ml, 1개", "lprice": 500000, "mallName": "네이버", "brand": "에릭슨", "category": "화장품/미용" },
+    { "title": "에릭슨 바이올로지 디펜스 바이오 리스펙 센시바실리아 크림 50ml(민감성), 1개", "lprice": 149000, "mallName": "네이버", "brand": "에릭슨", "category": "화장품/미용" },
+    { "title": "에릭슨 하이드라 어드밴스드 뉴트리 리페어 켄센트레이트 세럼 30ml, 2개", "lprice": 248500, "mallName": "네이버", "brand": "에릭슨", "category": "화장품/미용" },
+    { "title": "에릭슨 바이오로지 디펜스 뉴트리바실리아 크림 50ml(지성, 민감성), 1개", "lprice": 164000, "mallName": "네이버", "brand": "에릭슨", "category": "화장품/미용" },
+    { "title": "에릭슨 아쿠아 밸런스 플루이드 50ml", "lprice": 170000, "mallName": "파란코끼리책상", "brand": "에릭슨", "category": "화장품/미용" },
+    { "title": "에릭슨 아쿠아 리소스 크림 (구 MPC30크림)", "lprice": 155000, "mallName": "헬렌스킨케어", "brand": "에릭슨", "category": "화장품/미용" }
+  ]
+}
